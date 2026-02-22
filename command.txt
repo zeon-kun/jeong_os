@@ -1,0 +1,8 @@
+# check the build result
+cargo build
+
+# build the target bootimage
+cargo bootimage
+
+# run the qemu
+qemu-system-x86_64 -drive format=raw,file=target/jeong_os/debug/bootimage-jeong_os.bin
